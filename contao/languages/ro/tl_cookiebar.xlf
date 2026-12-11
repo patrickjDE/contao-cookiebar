@@ -229,6 +229,14 @@
         <source>Show consents</source>
         <target>Afișează consimțăminte</target>
       </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.0">
+        <source>Global configurations</source>
+        <target>Configurații globale</target>
+      </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.1">
+        <source>Manage global configurations</source>
+        <target>Administrează configurațiile globale</target>
+      </trans-unit>
       <trans-unit id="tl_cookiebar.essentialCookieLanguage.0">
         <source>Language of the essential cookie group</source>
         <target>Limba pentru grupul de cookie-uri esențiale</target>

@@ -172,6 +172,12 @@
       <trans-unit id="tl_cookiebar.cookieLog.1">
         <source>Show consents</source>
       </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.0">
+        <source>Global configurations</source>
+      </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.1">
+        <source>Manage global configurations</source>
+      </trans-unit>
       <trans-unit id="tl_cookiebar.essentialCookieLanguage.0">
         <source>Language of the essential cookie group</source>
       </trans-unit>

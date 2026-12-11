@@ -190,6 +190,11 @@ $GLOBALS['TL_DCA']['tl_cookiebar'] = [
                 'href'                => 'table=tl_cookie_log',
                 'icon'                => 'diff.svg',
             ],
+            'globalConfig' => [
+                'href'                => 'table=tl_cookie_config',
+                'icon'                => 'settings.svg',
+                'primary'             => true,
+            ],
         ],
         'operations' => [
             'edit',

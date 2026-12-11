@@ -228,6 +228,14 @@
         <source>Show consents</source>
         <target>Einwilligungen anzeigen</target>
       </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.0">
+        <source>Global configurations</source>
+        <target>Globale Konfigurationen</target>
+      </trans-unit>
+      <trans-unit id="tl_cookiebar.globalConfig.1">
+        <source>Manage global configurations</source>
+        <target>Globale Konfigurationen verwalten</target>
+      </trans-unit>
       <trans-unit id="tl_cookiebar.essentialCookieLanguage.0">
         <source>Language of the essential cookie group</source>
         <target>Sprache der essenziellen Cookiegruppe</target>
